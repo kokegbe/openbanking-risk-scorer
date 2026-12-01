@@ -1,0 +1,17 @@
+{
+  "metrics": {
+    "roc_auc": 0.7483,
+    "pr_auc": 0.7411,
+    "brier_score": 0.1992
+  },
+  "feature_importances": {
+    "gambling_spend_ratio": 0.1257,
+    "returned_dd_count": 0.1107,
+    "net_cash_buffer_avg": 0.0313,
+    "avg_monthly_income": 0.0263,
+    "income_volatility_cv": 0.0227,
+    "recent_3m_cash_buffer_trend": 0.018,
+    "essential_to_income_ratio": 0.0103,
+    "discretionary_to_income_ratio": -0.001
+  }
+}
